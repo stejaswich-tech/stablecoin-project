@@ -5,10 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b3a27609-a19f-46bb-bb82-d696f4235cfb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/stablecoin/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/stablecoin.py" beforeDir="false" afterPath="$PROJECT_DIR$/stablecoin/core.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_stablecoin.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_stablecoin.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
