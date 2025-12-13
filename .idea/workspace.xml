@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b3a27609-a19f-46bb-bb82-d696f4235cfb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stablecoin/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stablecoin.py" beforeDir="false" afterPath="$PROJECT_DIR$/stablecoin/core.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_stablecoin.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_stablecoin.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +39,12 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests in test_stablecoin.py.executor": "Run",
+    "Python tests.Python tests in tests_ci.py.executor": "Run",
+    "Python.__init__.executor": "Run",
+    "Python._init_.executor": "Run",
     "Python.ci.yml.executor": "Run",
+    "Python.core.executor": "Run",
     "Python.main.executor": "Run",
     "Python.stablecoin.executor": "Run",
     "Python.test_stablecoin.executor": "Run",
@@ -48,6 +54,11 @@
     "git-widget-placeholder": "main"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\pavanteja\PycharmProjects\stablecoin-project\stablecoin" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

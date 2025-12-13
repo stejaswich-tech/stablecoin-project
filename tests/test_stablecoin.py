@@ -1,4 +1,4 @@
-from stablecoin import StableCoin
+from stablecoin.core import StableCoin
 
 def test_mint():
     coin = StableCoin()
